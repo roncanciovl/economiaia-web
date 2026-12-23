@@ -1,3 +1,16 @@
+/* Los dos contactos de WhatsApp van siempre juntos, con su rótulo y su número. */
+.eia-whatsapp-par {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  /* En los pies con rejilla ocupa la fila entera. */
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
 /* Misma composición de icono y rótulo que los contactos del footer. */
 a.eia-whatsapp-footer.eia-whatsapp-footer {
   box-sizing: border-box;
@@ -6,7 +19,8 @@ a.eia-whatsapp-footer.eia-whatsapp-footer {
   align-items: center;
   justify-content: flex-start;
   gap: 8px;
-  width: 80px;
+  flex: none;
+  width: 108px !important;
   min-height: 44px;
   max-width: 100%;
   margin: 0;
@@ -58,6 +72,17 @@ a.eia-whatsapp-footer .eia-whatsapp-label {
   text-wrap: balance;
 }
 
+a.eia-whatsapp-footer .eia-whatsapp-numero {
+  margin-top: -6px;
+  color: #d9ffd1;
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
 a.eia-whatsapp-footer.eia-whatsapp-footer:hover .eia-whatsapp-icon {
   background: #10321a;
   border-color: #75ff5c;
@@ -75,7 +100,26 @@ a.eia-whatsapp-footer.eia-whatsapp-footer:active .eia-whatsapp-icon {
 
 @media (max-width: 600px) {
   .footer-premium-links a.eia-whatsapp-footer {
-    width: 70px;
+    width: 104px !important;
+  }
+
+  /* Deja los números por encima de los botones flotantes (índice y chat). */
+  .eia-contact-footer {
+    padding-bottom: 104px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .eia-whatsapp-par {
+    gap: 2px;
+  }
+
+  a.eia-whatsapp-footer.eia-whatsapp-footer {
+    width: 100px !important;
+  }
+
+  a.eia-whatsapp-footer .eia-whatsapp-numero {
+    font-size: 9.5px;
   }
 }
 
