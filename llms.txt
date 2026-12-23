@@ -113,8 +113,8 @@ del sitio o una implementación sustancialmente similar, citar como referencia:
 
 ## Contacto
 
-- WhatsApp Business: +57 304 365 6226 — https://wa.me/573043656226
-- Agente comercial 24/7 (WhatsApp): +57 301 975 0755 — https://wa.me/573019750755
+- WhatsApp Business: https://www.economiaia.business/api/whatsapp/business
+- Agente comercial 24/7 (WhatsApp): https://www.economiaia.business/api/whatsapp/agente
 - TikTok: @economiaia — https://www.tiktok.com/@economiaia
 - Web: https://www.economiaia.business
 - Bio oficial: https://descubre.economiaia.business
